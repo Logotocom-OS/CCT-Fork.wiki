@@ -1,0 +1,1 @@
+`os.shutdown()` shuts down the computer. It terminates every single task running.
