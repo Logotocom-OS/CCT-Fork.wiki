@@ -1,0 +1,1 @@
+`os.reboot()` reboots the computer. As it reboots, it will either open the OS you installed, or show the terminal.
